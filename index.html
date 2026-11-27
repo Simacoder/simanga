@@ -107,7 +107,7 @@ footer{text-align:center;color:var(--mute);padding:50px 0 120px;font-size:14px}
 const {useState,useEffect}=React;
 const EMAIL='simacoder@hotmail.com';
 const MAIL='mailto:'+EMAIL+'?subject='+encodeURIComponent('Hello Simanga');
-const L={li:'https://www.linkedin.com/in/simanga-mchunu-7570078a/',gh:'https://github.com/Simacoder',orcid:'https://orcid.org/0000-0001-9712-9705',yt:'https://www.youtube.com/@SimangaMchunu',zindi:'https://zindi.world/community?leaderboard=all-time&country=ZA',paper:'https://sciforum.net/paper/view/31494',icaad:'https://drive.google.com/file/d/1uNrNyCB6yGAuwioF3Q9LS7DMIxw8Vbci/view?usp=sharing',aoa:'https://drive.google.com/file/d/1wfRFKWC0HKwHGPKD4DxvNn86lkmUCv9f/view',pt:'https://github.com/pytorch-fdn/ambassador-program/issues/363',sasa:'https://sasaconference2026.org/',talk:'https://youtube.com/shorts/hMy1cLL1nb8',slides:'https://docs.google.com/presentation/d/1CCJaQ2SeDMZ3J_WKC1Y1clCIh6PqTvg5/preview',colab:'https://drive.google.com/file/d/1f8VGRQ1sA-DPHqCHdeopnJ3A4dpJqrQi/view',k8s:'https://github.com/Simacoder/k8s-observability-lab',lc:'https://leetcode.com/u/Simacoder/'};
+const L={li:'https://www.linkedin.com/in/simanga-mchunu-7570078a/',gh:'https://github.com/Simacoder',orcid:'https://orcid.org/0000-0001-9712-9705',yt:'https://www.youtube.com/@SimangaMchunu',zindi:'https://zindi.world/community?leaderboard=all-time&country=ZA',paper:'https://sciforum.net/paper/view/31494',icaad:'https://drive.google.com/file/d/1uNrNyCB6yGAuwioF3Q9LS7DMIxw8Vbci/view?usp=sharing',aoa:'https://drive.google.com/file/d/1wfRFKWC0HKwHGPKD4DxvNn86lkmUCv9f/view',pt:'https://github.com/pytorch-fdn/ambassador-program/issues/363',sasa:'https://sasaconference2026.org/',talk:'https://youtube.com/shorts/hMy1cLL1nb8',slides:'https://docs.google.com/presentation/d/1CCJaQ2SeDMZ3J_WKC1Y1clCIh6PqTvg5/preview',colab:'https://drive.google.com/file/d/1f8VGRQ1sA-DPHqCHdeopnJ3A4dpJqrQi/view',k8s:'https://github.com/Simacoder/k8s-observability-lab',lc:'https://leetcode.com/u/Simacoder/',inz:'https://github.com/Simacoder/inzulolwazi',inzLive:'https://inzulolwazi-api.onrender.com/#/'};
 const A=({href,children,...r})=><a href={href} target="_blank" rel="noopener noreferrer" {...r}>{children}</a>;
 const Verify=({href,label='Verify'})=><A href={href}>{label}</A>;
 
@@ -125,6 +125,7 @@ const press=[
  {src:'LinkedIn',t:'Featured on LinkedIn',p:'More coverage of my work, shared on LinkedIn.',u:'https://lnkd.in/p/dgAb4CD9',cta:'Read more'}
 ];
 const jobs=[
+ ['20 Nov 2026','Top 5 Winner, Andela x OpenAI Hackathon','Andela · OpenAI · Cape Town','Placed in the top 5 of the 2026 Andela x OpenAI hackathon in Cape Town, after two weeks of training and three days of building. My project, Inzulolwazi, is a web app and browser extension that re-examines African history and shows how it can be narrated from an African perspective rather than a colonial one. Received a US$500 prize.',[['Source code',L.inz],['Live demo',L.inzLive]]],
  ['17 – 20 Nov 2026','Organiser, SA Community Challenge: Predictive Insights Youth Income Prediction','Zindi Ambassador hackathon · HackerRank · UNISA','Organised and set up a four-day Zindi hackathon for students in South Africa, where participants built models to predict whether a young person is employed from labour market survey data. 22 participants joined and 16 were active. Prizes from HackerRank included a one-year Infinity Plan and mock interview credits.',[['Challenge page','https://zindi.world/competitions/predictive-insights-youth-income-prediction-challenge-sa-ambassador-hack']]],
  ['Oct 2026','Mentor and Technical Mentor, IBM Z Datathon 2026','Shooting Stars Foundation / IBM','Mentored and gave technical support to more than 17,000 participants from different countries in the 24-hour international datathon, for the second year in a row. Participants kept asking the same setup questions, so I built an agentic guide that helped students set up their LinuxONE Cloud environment, get mentor check-ins, troubleshoot technical issues and track deadlines with countdowns. Support queries dropped significantly compared with last year, which freed mentors to spend more time on participants\' projects.',[['Event page','https://www.starhacks.org/ibm-z-datathon-2026'],['Setup guide','https://ibmz-datathon-guide.vercel.app/']]],
  ['2026 – Present','PyTorch Foundation Ambassador','Community leadership','Promote PyTorch through technical education, workshops and mentorship. Gave a talk on the computational cost of LLMs at Deep Learning IndabaX Lesotho, November 2026.',[['Verify selection',L.pt]]],
@@ -136,6 +137,7 @@ const jobs=[
  ['Dec 2021 – May 2022','Field Officer Organizer','Statistics South Africa','Community mobilisation, census geography and data collection.']
 ];
 const projects=[
+ ['Inzulolwazi','Web app, browser extension, API','Built at the 2026 Andela x OpenAI hackathon in Cape Town, where it placed in the top 5. A web app and browser extension that re-examines African history and looks at how it can be narrated by Africans, not through a colonial narrative.','https://github.com/Simacoder/inzulolwazi','GitHub',['Live demo','https://inzulolwazi-api.onrender.com/#/'],'Andela x OpenAI · Top 5'],
  ['Are Chess Ratings Calibrated?','Probability for AI, Python, Lichess data, React, Vite','Final capstone for the Stanford Online course Probability for Artificial Intelligence. Asks whether chess ratings, used as win probabilities, are calibrated, using the open Lichess database. Includes data splitting, calibration fitting, bootstrap confidence intervals and a small interactive website.','https://github.com/Simacoder/pai','GitHub',['Live site','https://pai-sigma-teal.vercel.app/'],'Stanford Online capstone'],
  ['PolyDepend','Python, CLI and GUI, PyPI','Cross-language dependency resolver and manager. Analyses Python, JavaScript, Java, Ruby, Go and Rust projects, detects and resolves version conflicts, supports offline mode and dependency graphs, and is extensible through plugins. Install with pip install polydepend.','https://github.com/Simacoder/polydepend','GitHub',['PyPI package','https://pypi.org/project/polydepend/'],'Published on PyPI'],
  ['K8s Observability Lab (KCNA)','Kubernetes, Prometheus, kind','Hands-on KCNA Chapter 7 lab on cloud-native observability, built for the Andela KCNA cohort I train. Learners stand up a local kind or minikube cluster and work through probes, metrics-server, kube-state-metrics, Prometheus and PromQL, and metrics-driven autoscaling with an HPA.','https://github.com/Simacoder/k8s-observability-lab','GitHub',null,'Andela KCNA cohort'],
@@ -153,11 +155,11 @@ const skills=[
  ['Data and tools','SQL, PostgreSQL, MongoDB, Tableau, Power BI, Git, Linux, React, Angular']
 ];
 const awards=[
- ['Multiple-time hackathon and datathon winner'],['Mentor, IBM Z Datathon 2026 (second consecutive year)','https://www.starhacks.org/ibm-z-datathon-2026'],
+ ['Top 5 winner, Andela x OpenAI Hackathon 2026, Cape Town (Inzulolwazi)',L.inzLive],['Multiple-time hackathon and datathon winner'],['Mentor, IBM Z Datathon 2026 (second consecutive year)','https://www.starhacks.org/ibm-z-datathon-2026'],
  ['2026 PyTorch Foundation Ambassador',L.pt],['Oral presentation accepted: ICAAD 2026',L.icaad],['SASA 2026 poster accepted (A100)',L.sasa],['AOA Rising Stars 2026 Excellence Certificate',L.aoa],['Top Olympiad Mathematics student, AOA class of 2026'],
  ['Won IBM Z Datathon 2024 (global number 1)'],['Won ALX Hackathon 2024'],['2nd place, Zindi / IndabaX South Africa 2025 hackathon with InstaDeep'],['Top 15 Young Geek Award, class of 2026'],['Speaker: Deep Learning IndabaX South Africa 2026 and Lesotho 2026'],['Zindi Ambassador 2025/26, 2x Tableau Ambassador'],['DIRISA Datathon judge and technical mentor 2025']
 ];
-const stats=[['17,000+','participants mentored at IBM Z Datathon 2026'],['#1','global winner, IBM Z Datathon 2024'],['4','conference talks and acceptances in 2026'],['Multiple','hackathon and datathon wins']];
+const stats=[['17,000+','participants mentored at IBM Z Datathon 2026'],['Top 5','Andela x OpenAI Hackathon 2026, Cape Town'],['#1','global winner, IBM Z Datathon 2024'],['4','conference talks and acceptances in 2026'],['Multiple','hackathon and datathon wins']];
 const teach=[
  {tag:'17 to 18 Nov 2026 · Lesotho',t:'Understanding the Computational Cost of LLMs with PyTorch',p:'Talk at Deep Learning IndabaX Lesotho as a PyTorch Ambassador. How to estimate parameters, FLOPs, training memory, the KV cache and memory-bound decoding on paper, then check each estimate in PyTorch. Includes a practice notebook that runs on a laptop CPU.',l:[['Slides','talks/LLM_Computational_Cost_IndabaX_Lesotho.pptx'],['Practice notebook','talks/LLM_cost_practice.ipynb']]},
  {tag:'29 May 2026 · Online',t:'Building a Large Language Model from Scratch',p:'An introductory practical session on building and understanding LLMs using Python and AI fundamentals. Hosted by Dorothy Akoth for Divas in AI, with Zindi.',l:[['Slides',L.slides],['Colab notebook',L.colab]]},
@@ -195,6 +197,12 @@ function Refer(){
 
 const cats=['All','Talks','Mentoring & judging','Competitions','Community'];
 const pics=[
+ ['andela-openai-cheque-peace','Top 5 winner at the 2026 Andela x OpenAI hackathon, Cape Town, 20 Nov 2026','Competitions',1600,1200],
+ ['andela-openai-winners-stage','On stage with the other winners at the Andela x OpenAI hackathon, Cape Town','Competitions',2212,1659],
+ ['andela-openai-cheque-handover','Receiving the Andela x OpenAI prize cheque on stage','Competitions',2212,1659],
+ ['andela-openai-cheque-portrait','Andela x OpenAI hackathon prize, Cape Town, 20 Nov 2026','Competitions',1200,1600],
+ ['andela-openai-cheque-letters','With the prize cheque after the Andela x OpenAI hackathon','Competitions',1280,960],
+ ['andela-openai-sign','The OpenAI lit letters at the Andela x OpenAI hackathon venue, Cape Town','Community',1600,1200],
  ['llm-session','Speaker at "Building a Large Language Model from Scratch", Divas in AI with Zindi, 29 May 2026','Talks',800,800],
  ['indabax-2026-talk','Presenting my ASR research at Deep Learning IndabaX South Africa 2026','Talks',461,1000],
  ['indabax-2026-slide','Title slide of my contributed talk, 8 July 2026','Talks',1000,1000],
@@ -202,7 +210,7 @@ const pics=[
  ['zindi-study-jam','Zindi Study Jam I hosted: Financial Health Prediction Challenge, 14 Feb 2026','Talks',1000,1000],
  ['mentoring-google-zindi','Mentoring participants at the Google Zindi hackathon 2026, Johannesburg','Mentoring & judging',1000,693],
  ['mentoring-pupils','Mentoring a school pupil team in the challenge, Cape Town','Mentoring & judging',1000,707],
- ['judging-prep','Preparing to judge the technical side of participants , Dec 2025\' projects','Mentoring & judging',1000,707],
+ ['judging-prep','Preparing to judge the technical side of participants\' projects, Dec 2025','Mentoring & judging',1000,707],
  ['judge-dirisa','Technical judge, DIRISA Datathon','Mentoring & judging',1000,707],
  ['venda-winners','University of Limpopo students, I mentored won the DIRISA challenge, Dec 2025','Mentoring & judging',1000,707],
  ['second-place','2nd place, Zindi hackathon with InstaDeep, Cape Town, July 2025','Competitions',1000,667],
@@ -349,7 +357,7 @@ function App(){
  </div></Sec>
 
  <Sec id="experience" title="Experience"><div className="tl">
-  {jobs.map(j=><article className="item raise" key={j[1]+j[0]}><div className="when">{j[0]}</div><div><h3>{j[1]}</h3><div style={{color:'var(--mute)',fontSize:14}}>{j[2]}</div><p>{j[3]}</p>{(j[4]||[]).map(([n,h])=><Verify key={n} href={h} label={n}/>)}</div></article>)}
+  {jobs.map(j=><article className="item raise" key={j[1]+j[0]}><div className="when">{j[0]}</div><div><h3>{j[1]}</h3><div style={{color:'var(--mute)',fontSize:14}}>{j[2]}</div><p>{j[3]}</p><div className="row" style={{marginTop:0,gap:18}}>{(j[4]||[]).map(([n,h])=><Verify key={n} href={h} label={n}/>)}</div></div></article>)}
  </div></Sec>
 
  <Sec id="projects" title="Projects"><div className="grid">
