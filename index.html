@@ -197,12 +197,12 @@ function Refer(){
 
 const cats=['All','Talks','Mentoring & judging','Competitions','Community'];
 const pics=[
- ['andela-openai-cheque-peace','Top 5 winner at the 2026 Andela x OpenAI hackathon, Cape Town, 20 Nov 2026','Competitions',1600,1200],
- ['andela-openai-winners-stage','On stage with the other winners at the Andela x OpenAI hackathon, Cape Town','Competitions',2212,1659],
- ['andela-openai-cheque-handover','Receiving the Andela x OpenAI prize cheque on stage','Competitions',2212,1659],
- ['andela-openai-cheque-portrait','Andela x OpenAI hackathon prize, Cape Town, 20 Nov 2026','Competitions',1200,1600],
- ['andela-openai-cheque-letters','With the prize cheque after the Andela x OpenAI hackathon','Competitions',1280,960],
- ['andela-openai-sign','The OpenAI lit letters at the Andela x OpenAI hackathon venue, Cape Town','Community',1600,1200],
+ ['andela-openai-cheque-peace.jpeg','Top 5 winner at the 2026 Andela x OpenAI hackathon, Cape Town, 20 Nov 2026','Competitions',1600,1200],
+ ['andela-openai-winners-stage.jpeg','On stage with the other winners at the Andela x OpenAI hackathon, Cape Town','Competitions',2212,1659],
+ ['andela-openai-cheque-handover.jpeg','Receiving the Andela x OpenAI prize cheque on stage','Competitions',2212,1659],
+ ['andela-openai-cheque-portrait.jpeg','Andela x OpenAI hackathon prize, Cape Town, 20 Nov 2026','Competitions',1200,1600],
+ ['andela-openai-cheque-letters.jpeg','With the prize cheque after the Andela x OpenAI hackathon','Competitions',1280,960],
+ ['andela-openai-sign.jpeg','The OpenAI lit letters at the Andela x OpenAI hackathon venue, Cape Town','Community',1600,1200],
  ['llm-session','Speaker at "Building a Large Language Model from Scratch", Divas in AI with Zindi, 29 May 2026','Talks',800,800],
  ['indabax-2026-talk','Presenting my ASR research at Deep Learning IndabaX South Africa 2026','Talks',461,1000],
  ['indabax-2026-slide','Title slide of my contributed talk, 8 July 2026','Talks',1000,1000],
@@ -221,13 +221,14 @@ const pics=[
  ['preppilot-team','PrepPilot team at the UNISA agentic hackathon, September 2026','Competitions',1000,750],
  ['preppilot-trio','PrepPilot teammates at the UNISA agentic hackathon, September 2026','Competitions',750,1000]
 ];
+const imgSrc=n=>'gallery/'+(/\.\w+$/.test(n)?n:n+'.jpg');
 function Gallery(){const[c,setC]=useState('All');const[o,setO]=useState(null);
  useEffect(()=>{const k=e=>e.key==='Escape'&&setO(null);window.addEventListener('keydown',k);return()=>window.removeEventListener('keydown',k)},[]);
  const list=pics.filter(p=>c==='All'||p[2]===c);
  return <>
   <div className="row" style={{marginTop:0,marginBottom:26}}>{cats.map(x=><button key={x} className={'pill'+(c===x?' on':'')} aria-pressed={c===x} onClick={()=>setC(x)}>{x}</button>)}</div>
-  <div className="gal">{list.map(p=><figure className="g raise" key={p[0]}><button className="gb" onClick={()=>setO(p)} aria-label={'Enlarge photo: '+p[1]}><img src={'gallery/'+p[0]+'.jpg'} alt={p[1]} width={p[3]} height={p[4]} loading="lazy"/></button><figcaption>{p[1]}</figcaption></figure>)}</div>
-  {o&&<div className="lb" role="dialog" aria-modal="true" onClick={()=>setO(null)}><img src={'gallery/'+o[0]+'.jpg'} alt={o[1]}/><p>{o[1]}</p><button className="btn" onClick={()=>setO(null)}>Close</button></div>}
+  <div className="gal">{list.map(p=><figure className="g raise" key={p[0]}><button className="gb" onClick={()=>setO(p)} aria-label={'Enlarge photo: '+p[1]}><img src={imgSrc(p[0])} alt={p[1]} width={p[3]} height={p[4]} loading="lazy"/></button><figcaption>{p[1]}</figcaption></figure>)}</div>
+  {o&&<div className="lb" role="dialog" aria-modal="true" onClick={()=>setO(null)}><img src={imgSrc(o[0])} alt={o[1]}/><p>{o[1]}</p><button className="btn" onClick={()=>setO(null)}>Close</button></div>}
  </>}
 const FORM_ENDPOINT='https://formsubmit.co/ajax/datawithsima@gmail.com';
 const FORM_MAIL='datawithsima@gmail.com';
