@@ -117,6 +117,8 @@ const research=[
  {tag:'Poster',t:'Expanded Sample Space Theory (ESST) at SASA 2026',p:'Abstract A100 accepted as a poster presentation by the SASA 2026 Scientific Program Committee, Boksburg.',l:[['Conference site',L.sasa]]}
 ];
 const press=[
+ {src:'AF.NET · AIFOD, Dec 2026',t:'OpenAI and Andela Train 85 South African Engineers in Cape Town',p:'AI for Developing Countries Forum coverage of the Andela x OpenAI Codex Accelerator, with an analysis column that features my bilingual isiZulu project, Inzulolwazi, and its citation-gated retrieval.',u:'https://af.net/realtime/openai-and-andela-train-85-south-african-engineers-in-cape-town/',cta:'Read the article'},
+ {src:'UNISA CSET News · 14 Dec 2026',t:'UNISA Team Secures Second Place at the 2026 DIRISA Student Datathon Challenge',p:'The UNISA College of Science, Engineering and Technology newsletter congratulates the team and its mentor on 2nd place at the 8th DIRISA Student Datathon Challenge, hosted by the CSIR at Stellenbosch University.',u:'press/CSET-News-14-Dec-2026.pdf',cta:'Read the newsletter'},
  {src:'TRUFM · Radio',t:'Science and Technology: discussing mathematics as a discipline',p:'A TRUFM radio discussion on mathematics as a discipline, shared on the station\'s Facebook page.',u:'https://web.facebook.com/trufm/posts/scienceandtechnology-we-are-discussing-mathematics-as-a-discipline-with-simanga-/1424538889719284/?_rdc=1&_rdr#',cta:'View the post'},
  {src:'IBM Community · Blog, Apr 2025',t:'Harnessing the Power of IBM LinuxONE',p:'An article I wrote for the IBM Community, published on 24 April 2025.',u:'https://community.ibm.com/community/user/blogs/simanga-mchunu/2025/04/24/harnessing-the-power-of-ibm-linuxone',cta:'Read the article'},
  {src:'Geekulcha · Young Geeks',t:'Young Geeks profile: Simanga Mchunu',p:'My profile page in the Geekulcha Young Geeks programme.',u:'https://www.geekulcha.dev/young-geeks/simanga-mchunu?fers=Hil1SUnjgxB2h3ZMjZfO',cta:'View the profile'},
@@ -237,8 +239,8 @@ function Gallery(){const[c,setC]=useState('All');const[o,setO]=useState(null);
   <div className="gal">{list.map(p=><figure className="g raise" key={p[0]}><button className="gb" onClick={()=>setO(p)} aria-label={'Enlarge photo: '+p[1]}><img src={imgSrc(p[0])} alt={p[1]} width={p[3]} height={p[4]} loading="lazy"/></button><figcaption>{p[1]}</figcaption></figure>)}</div>
   {o&&<div className="lb" role="dialog" aria-modal="true" onClick={()=>setO(null)}><img src={imgSrc(o[0])} alt={o[1]}/><p>{o[1]}</p><button className="btn" onClick={()=>setO(null)}>Close</button></div>}
  </>}
-const FORM_ENDPOINT='https://formsubmit.co/ajax/datawithsima@gmail.com';
 const FORM_MAIL='datawithsima@gmail.com';
+const FORM_ENDPOINT='https://formsubmit.co/ajax/'+FORM_MAIL;
 const kinds=['Solve a project for me','Mentorship','Tutoring','Build a project','Research collaboration'];
 function RequestForm(){
  const[st,setSt]=useState('idle');
