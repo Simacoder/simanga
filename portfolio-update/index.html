@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simanga Mchunu |ML Engineer, ML Researcher, Backend, MLOps & DevOps Engineer, Applied Mathematician, Trainer</title>
+<meta name="description" content="Portfolio of Simanga Mchunu: ML Engineer, ML Researcher, backend engineer, MLOps and DevOps practitioner, applied mathematician and trainer.">
+<meta property="og:title" content="Simanga Mchunu | ML Engineer, ML Researcher, Backend, MLOps & DevOps Engineer, Trainer">
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e6eaf1;--hi:#fff;--lo:#b9c1d3;--ink:#1c2740;--mute:#525d77;--acc:#1b6f80;--accbg:#1b6f80;--onacc:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e2330;--hi:#2a3144;--lo:#12151e;--ink:#e8ecf5;--mute:#a4afc6;--acc:#6bc8da;--accbg:#6bc8da;--onacc:#10222a}}
+:root[data-theme="dark"]{--bg:#1e2330;--hi:#2a3144;--lo:#12151e;--ink:#e8ecf5;--mute:#a4afc6;--acc:#6bc8da;--accbg:#6bc8da;--onacc:#10222a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;height:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,'DM Sans',system-ui,sans-serif;line-height:1.2;margin:0}
+a{color:var(--acc)}a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.raise{background:var(--bg);box-shadow:9px 9px 20px var(--lo),-9px -9px 20px var(--hi);border-radius:24px}
+.inset{background:var(--bg);box-shadow:inset 5px 5px 11px var(--lo),inset -5px -5px 11px var(--hi);border-radius:16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.only-m{display:none}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;padding:12px 0 8px;background:var(--bg)}
+nav .wrap{display:flex;gap:14px;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);flex:none;margin-bottom:6px;position:relative;z-index:1;background:var(--bg);padding-right:8px}
+.brand img{height:38px;width:auto;border-radius:10px;display:block;box-shadow:4px 4px 9px var(--lo),-4px -4px 9px var(--hi)}
+.brand b{font:700 17px Sora,sans-serif;white-space:nowrap}
+.menu{display:flex;gap:8px;align-items:center;flex:1;min-width:0;justify-content:flex-start;overflow-x:auto;padding:6px 6px 12px}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:0;border-radius:14px;cursor:pointer;background:var(--bg);box-shadow:4px 4px 9px var(--lo),-4px -4px 9px var(--hi);flex-direction:column;align-items:center;justify-content:center;gap:5px;margin-bottom:6px}
+.burger span{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.burger[aria-expanded="true"]{box-shadow:inset 3px 3px 7px var(--lo),inset -3px -3px 7px var(--hi)}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.pill{border:0;cursor:pointer;color:var(--ink);text-decoration:none;font:500 13.5px 'DM Sans',sans-serif;padding:8px 11px;border-radius:999px;background:var(--bg);box-shadow:4px 4px 9px var(--lo),-4px -4px 9px var(--hi);white-space:nowrap;display:inline-block}
+.pill:hover,.pill.on{box-shadow:inset 3px 3px 7px var(--lo),inset -3px -3px 7px var(--hi);color:var(--acc)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:start;padding:26px 0 14px}
+.hero h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.02em}
+.hero p{color:var(--mute);font-size:18px;max-width:52ch}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;text-decoration:none;font:700 15px Sora,sans-serif;padding:14px 24px;border-radius:16px;background:var(--accbg);color:var(--onacc);box-shadow:6px 6px 14px var(--lo),-6px -6px 14px var(--hi);transition:box-shadow .15s}
+.btn:active{box-shadow:inset 4px 4px 9px rgba(0,0,0,.35),inset -2px -2px 6px rgba(255,255,255,.2)}
+.btn.soft{background:var(--bg);color:var(--ink)}
+.card{padding:28px;text-align:left}
+.photo{display:block;width:100%;height:230px;object-fit:cover;object-position:50% 20%;border-radius:12px}
+.card .name{font:700 22px Sora,sans-serif}.card .role{color:var(--mute);margin:2px 0 18px}
+.card ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:10px}
+.card li{padding:11px 15px;font-size:15px;word-break:break-word}
+section{padding:46px 0 6px}
+h2{font-size:30px;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+.item{padding:26px}.item h3{font-size:18px;margin-bottom:6px}.item p{margin:6px 0 12px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--acc);padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.tl{display:grid;gap:22px}
+.tl .item{display:grid;grid-template-columns:170px 1fr;gap:20px}
+.tl .when{color:var(--acc);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{padding:8px 15px;font-size:14px}
+.skill h3{font-size:16px;margin-bottom:14px}
+.aw{list-style:none;margin:0;padding:0;display:grid;gap:14px}.aw li{padding:14px 18px}
+footer{text-align:center;color:var(--mute);padding:50px 0 120px;font-size:14px}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:20}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.tl .item{grid-template-columns:1fr;gap:6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:34px}
+.stat{padding:18px}.stat b{display:block;font:700 28px Sora,sans-serif;color:var(--acc)}.stat span{font-size:13px;color:var(--mute);line-height:1.4;display:block}
+.gal{columns:3 270px;column-gap:24px}
+.g{break-inside:avoid;margin:0 0 24px;padding:12px;display:block}
+.gb{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden}
+.gb img{display:block;width:100%;height:auto;border-radius:14px}
+.g figcaption{font-size:14px;color:var(--mute);padding:12px 6px 4px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,14,24,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;color:#fff;text-align:center}
+.lb img{max-width:92vw;max-height:74vh;object-fit:contain;border-radius:12px}.lb p{margin:0;max-width:60ch}
+
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+.field{display:grid;gap:7px;margin-bottom:18px;text-align:left}.field label{font-weight:700;font-size:14px}
+.in{width:100%;border:0;padding:14px 16px;font:inherit;color:var(--ink);background:var(--bg);border-radius:14px;box-shadow:inset 5px 5px 11px var(--lo),inset -5px -5px 11px var(--hi)}
+.in:focus-visible{outline:3px solid var(--acc);outline-offset:2px}textarea.in{min-height:150px;resize:vertical}
+.msg{margin-top:16px;padding:14px 16px;font-weight:500}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr}}
+@media(max-width:1120px){
+ .burger{display:flex}
+ .brand b{font-size:16px}
+ .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;flex:none;max-height:calc(100vh - 90px);overflow:visible;overflow-y:auto;padding:18px 22px 26px;background:var(--bg);box-shadow:0 18px 28px var(--lo);border-radius:0 0 24px 24px}
+ .menu.open{display:flex}
+ .menu .pill{text-align:left;padding:14px 18px;font-size:16px;border-radius:14px}
+ .only-m{display:inline-block}
+}
+@media(prefers-reduced-motion:reduce){.burger span{transition:none}}
+
+.logo{display:inline-flex;align-items:center;justify-content:center;height:58px;min-width:58px;padding:0 14px;margin-bottom:16px;border-radius:16px;background:#fff;box-shadow:4px 4px 9px var(--lo),-4px -4px 9px var(--hi)}
+.logo img{display:block;height:28px;width:auto}
+.clamp{display:-webkit-box;-webkit-line-clamp:4;line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font-size:13px;color:var(--mute);margin:0 0 16px;line-height:1.5}
+.note{font-size:13px;color:var(--mute);margin:22px 0 0}
+.pimg{display:block;width:100%;height:auto;border-radius:14px;margin-bottom:16px}
+.ico{width:16px;height:16px;flex:none}
+.pill.ic,.ilink{display:inline-flex;align-items:center;gap:7px}
+.cert .chips span{font-size:13px;padding:5px 12px}
+.refmsg{padding:18px 20px;white-space:pre-wrap;word-break:break-word;font-size:15px;line-height:1.6;color:var(--ink);text-align:left;margin:0 0 6px;font-family:'DM Sans',system-ui,sans-serif}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"></script>
+<script type="text/babel">
+const {useState,useEffect}=React;
+const EMAIL='simacoder@hotmail.com';
+const MAIL='mailto:'+EMAIL+'?subject='+encodeURIComponent('Hello Simanga');
+const L={li:'https://www.linkedin.com/in/simanga-mchunu-7570078a/',gh:'https://github.com/Simacoder',orcid:'https://orcid.org/0000-0001-9712-9705',yt:'https://www.youtube.com/@SimangaMchunu',zindi:'https://zindi.world/community?leaderboard=all-time&country=ZA',esst:'https://icaad.selcuk.edu.tr/publications/icaad-2026-proceedings-book-v23.pdf',esstDoi:'https://doi.org/10.59726/SUPress/9789754482843',paper:'https://sciforum.net/paper/view/31494',icaad:'https://drive.google.com/file/d/1uNrNyCB6yGAuwioF3Q9LS7DMIxw8Vbci/view?usp=sharing',aoa:'https://drive.google.com/file/d/1wfRFKWC0HKwHGPKD4DxvNn86lkmUCv9f/view',pt:'https://github.com/pytorch-fdn/ambassador-program/issues/363',ptDec:'https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/',sasa:'https://sasaconference2026.org/',talk:'https://youtube.com/shorts/hMy1cLL1nb8',slides:'https://docs.google.com/presentation/d/1CCJaQ2SeDMZ3J_WKC1Y1clCIh6PqTvg5/preview',colab:'https://drive.google.com/file/d/1f8VGRQ1sA-DPHqCHdeopnJ3A4dpJqrQi/view',k8s:'https://github.com/Simacoder/k8s-observability-lab',lc:'https://leetcode.com/u/Simacoder/',inz:'https://github.com/Simacoder/inzulolwazi',inzLive:'https://inzulolwazi-api.onrender.com/#/',campus:'https://campusaccompany-ai.netlify.app/',credly:'https://www.credly.com/users/simanga-comfort-mchunu',certAmd:'https://www.credly.com/badges/06e95097-cd60-4033-80d9-2a5df9aa3010',certKcna:'https://www.credly.com/badges/1a14d23a-bd54-4aa3-b0f4-c7bbbb3c1790',certPt:'https://www.credly.com/badges/a6a41164-333d-40b7-80a4-6434852df329',certWqu:'https://www.credly.com/badges/0e5f56ba-0707-43d3-8864-d3070a93e950'};
+const ICONS={"github":["currentColor","M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"],"linkedin":["#0A66C2","M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"],"orcid":["#A6CE39","M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"],"leetcode":["#FFA116","M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"],"credly":["#FF6B00","M23.8 13.154a.299.299 0 0 0-.101-.024.407.407 0 0 0-.202.048c-.06.028-.092.08-.127.136-.087.128-.15.268-.226.4-.107.187-.246.351-.38.515-.135.156-.286.291-.424.44-.028.027-.072.043-.107.027-.028-.016-.036-.056-.032-.088.04-.38.075-.763.123-1.138.02-.172.043-.336.063-.512.028-.247.056-.487.087-.735l.234-1.824c.02-.128.032-.372-.135-.52a.446.446 0 0 0-.233-.116.46.46 0 0 0-.254.06c-.226.16-.297.504-.365.76-.142.603-.178 1.241-.471 1.804a1.772 1.772 0 0 1-.202.316.668.668 0 0 1-.186.18.332.332 0 0 1-.246.051.365.365 0 0 1-.238-.207.871.87 0 0 1-.063-.324 4.499 4.499 0 0 1 .24-1.585c.045-.132.089-.252.104-.383.028-.156.028-.38-.114-.516-.131-.128-.337-.18-.504-.128-.194.056-.31.244-.372.392-.198.463-.25.95-.317 1.446-.044.327-.127.64-.293.926a2.717 2.717 0 0 1-.603.72c-.118.087-.222.123-.328.107a.376.376 0 0 1-.278-.208.875.875 0 0 1-.095-.315 3.361 3.36 0 0 1-.036-.616c.004-.223 0-.44.044-.658.075-.39.678-1.937.808-2.345.135-.407.262-.823.353-1.246.08-.38.123-.767.11-1.15-.007-.277-.07-.576-.288-.736a.611.61 0 0 0-.603-.048.968.968 0 0 0-.455.428 2.53 2.53 0 0 0-.226.59 12.01 12.01 0 0 0-.266 1.29c-.071.429-.138.848-.206 1.268-.06.355-.206 1.614-.261 1.88-.06.272-.175.54-.301.787-.131.268-.258.536-.408.791a.694.694 0 0 1-.175.224c-.08.06-.182.088-.27.048-.102-.048-.146-.176-.166-.292-.075-.435-.012-.875.072-1.302.083-.431.44-2.4.519-2.851.099-.532.24-1.05.285-1.59.028-.388.09-.88-.202-1.187-.115-.136-.31-.16-.44-.136-.174.036-.31.176-.388.296-.1.128-.186.28-.258.467-.115.284-.186.615-.261.91l-.032.129c-.083.383-.143.77-.186 1.162a16.95 16.948 0 0 0-.06.632c-.008.1-.016.203-.027.307 0 .08.007.168-.028.244a.304.304 0 0 1-.052.068c-.08.072-.202.06-.31.056-.557-.016-1.045.3-1.35.755-.18.252-.281.542-.39.834-.01.048-.034.1-.054.152-.051.143-.13.327-.222.511a3.037 3.037 0 0 1-.317.46 3.285 3.285 0 0 1-.384.41 1.123 1.123 0 0 1-.515.26c-.174.04-.384-.043-.543-.203a.916.916 0 0 1-.206-.54c-.004-.055-.004-.115.028-.163.05-.068.146-.072.23-.076a1.623 1.623 0 0 0 1.375-1.015c.138-.34.178-.698.122-1.046a1.193 1.193 0 0 0-.19-.48.9.9 0 0 0-.396-.323c-.293-.14-.658-.127-1.01.004-.575.232-.951.74-1.134 1.562l-.02.088c-.114.487-.23 1-.582 1.354-.127.12-.261.163-.368.143-.044-.004-.08-.04-.103-.075-.096-.16.003-.532.15-1a4.1 4.1 0 0 0 .1-.366.925.925 0 0 0-.108-.495.783.783 0 0 0-.372-.324c-.143-.064-.31-.06-.468-.06h-.047c-.044 0-.103 0-.151-.012a.215.215 0 0 1-.147-.127.485.485 0 0 1 .016-.232c.004-.02.012-.048.016-.072a.368.368 0 0 0-.162-.412.509.509 0 0 0-.468-.036.768.768 0 0 0-.364.348.769.769 0 0 0-.103.48c.04.13.07.32.043.475-.055.28-.222.51-.384.74-.04.05-.072.106-.107.16a4.96 4.96 0 0 1-.706.825c-.372.335-.804.575-1.232.67-.745.165-1.506-.06-1.91-.734-.222-.38-.32-.827-.348-1.266a5.425 5.425 0 0 1 .424-2.516c.328-.76.816-1.52 1.715-1.614.353-.04.753.083.912.4.115.23.075.506 0 .75-.072.244-.175.49-.18.75-.003.26.124.54.37.616.238.072.495-.08.634-.29.138-.21.186-.46.245-.704a6.282 6.281 0 0 1 .662-1.634c.139-.236.297-.488.254-.76a.543.543 0 0 0-.373-.415.543.543 0 0 0-.535.144c-.134.148-.206.371-.387.43-.17.06-.35-.055-.507-.134-.6-.32-1.336-.312-1.963-.048-.634.25-1.146.735-1.526 1.294C.462 8.53.098 9.508.022 10.48c-.027.34-.031.695 0 1.038.036.46.1.854.214 1.206.139.423.317.79.547 1.094.266.34.587.6.94.747.372.148.784.22 1.192.208a3.172 3.172 0 0 0 1.177-.283 4.29 4.29 0 0 0 1.026-.68c.309-.26.594-.559.84-.89.162-.224.309-.46.44-.708a4.83 4.83 0 0 0 .178-.383c.044-.104.087-.215.202-.26.056-.043.15-.02.202.013.064.04.115.075.135.135.048.116.02.232-.004.332v.012c-.028.1-.055.203-.091.303-.14.424-.238.811-.16 1.195.045.207.128.387.25.527a.84.84 0 0 0 .504.264c.246.04.51-.028.725-.132.143-.068.278-.156.397-.26.06-.06.122-.12.174-.184.044-.06.087-.147.178-.143a.15.15 0 0 1 .107.064c.028.031.04.071.06.115.23.52.776.84 1.335.84h.07c.27 0 .556-.093.79-.22.27-.14.48-.348.7-.552.02-.016.045-.04.073-.044.035-.008.07.012.099.044a.26.26 0 0 1 .047.1c.135.34.46.6.824.66a1.1 1.1 0 0 0 .99-.356c.056-.06.104-.128.167-.176.064-.044.15-.076.222-.044.107.04.135.164.182.268.107.235.357.371.615.375.289 0 .554-.148.764-.34.195-.183.353-.399.516-.61a.328.328 0 0 1 .106-.096c.04-.024.096-.028.13 0 .033.024.045.06.06.091.163.4.587.652 1.01.648.417-.004.809-.224 1.103-.516.095-.092.194-.2.32-.21.14-.017.207.114.254.22.072.142.115.238.25.338.158.116.36.152.547.1.17-.04.34-.156.47-.316.072-.088.112-.204.19-.284.092-.087.132.028.136.1.016.116.016.236.008.352-.016.236-.052.471-.08.703-.011.068-.02.136-.063.188-.06.068-.166.08-.253.064a2.898 2.898 0 0 0-.321-.028l-.14-.016c-.201-.012-.4-.036-.61-.044h-.185c-.404 0-.733.048-1.03.16-.48.187-.852.57-1.003 1.018a1.305 1.305 0 0 0-.052.64c.04.203.13.403.282.587.265.315.68.515 1.149.543.408.02.852-.064 1.292-.26.848-.367 1.482-1.094 1.696-1.95 0-.02.01-.039.023-.043.298-.104.57-.248.813-.428.245-.187.467-.399.65-.643.09-.12.174-.243.253-.37.07-.125.13-.257.202-.38a.906.906 0 0 0 .13-.316.411.411 0 0 0-.05-.328.257.257 0 0 0-.135-.124m-13.68-1.63c.017-.071.045-.14.06-.206a1.9 1.9 0 0 1 .262-.504c.04-.048.08-.1.135-.136a.246.246 0 0 1 .186-.048c.107.02.183.128.202.236.032.18-.04.396-.114.555a1.097 1.097 0 0 1-.31.415c-.06.044-.114.088-.178.116-.028.008-.063.028-.115.028h-.016c-.055 0-.114-.028-.126-.088a.827.827 0 0 1 .015-.367m4.308-.184c-.004.072-.024.148-.028.223a4.91 4.91 0 0 0 0 .779c.012.152.047.3-.016.444a1.069 1.069 0 0 1-.567.643.555.555 0 0 1-.245.056c-.02 0-.04-.004-.06-.004-.12 0-.214-.092-.265-.18a.871.87 0 0 1-.1-.272 2.129 2.129 0 0 1 .072-1.122c.08-.22.202-.435.38-.594a.874.874 0 0 1 .563-.24.31.31 0 0 1 .206.064c.04.044.06.104.056.164a.05.05 0 0 1 .004.04m6.43 4.653c-.015.044-.06.104-.08.14-.042.08-.102.163-.161.235a2.562 2.562 0 0 1-.317.304c-.238.18-.503.311-.777.387a2.025 2.025 0 0 1-.487.072h-.04a.795.795 0 0 1-.515-.18.433.433 0 0 1-.158-.25.537.537 0 0 1 .047-.305.776.776 0 0 1 .38-.383c.326-.16.682-.176 1.019-.16.139.004.265.012.4.02.107.004.218.012.325.024.056 0 .115.004.17.012.044.004.092-.004.135.008.06.004.068.036.06.076"],"youtube":["#FF0000","M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"],"pypi":["#3775A9","M23.922 13.58v3.912L20.55 18.72l-.078.055.052.037 3.45-1.256.026-.036v-3.997l-.053-.036-.025.092z M23.621 5.618l-3.04 1.107v3.912l3.339-1.215V5.509zM23.92 13.457V9.544l-3.336 1.215v3.913zM20.47 14.71V10.8L17.17 12v3.913zM17.034 19.996v-3.912l-3.313 1.206v3.912zM17.17 16.057v3.868l3.314-1.206V14.85l-3.314 1.206zm2.093 1.882c-.367.134-.663-.074-.663-.463s.296-.814.663-.947c.365-.133.662.075.662.464s-.297.814-.662.946z M13.225 9.315l.365-.132-3.285-1.197-3.323 1.21.102.037 3.184 1.16zM20.507 10.664V6.751L17.17 7.965v3.913zM17.058 11.918V8.005l-3.302 1.202v3.912zM13.643 9.246l-3.336 1.215v3.913l3.336-1.215zM6.907 13.165l3.322 1.209v-3.913L6.907 9.252z M10.34 7.873l3.281 1.193V5.198l-3.28-1.193zM20.507 2.715L17.19 3.922v3.913l3.317-1.207zM16.95 3.903L13.724 2.73l-3.269 1.19 3.225 1.174zM15.365 4.606l-1.624.592v3.868l3.317-1.207V3.991l-1.693.615zm-.391 2.778c-.367.134-.662-.074-.662-.464s.295-.813.662-.946c.366-.133.663.074.663.464s-.297.813-.663.946z M10.229 18.41v-3.914l-3.322-1.209V17.2zM13.678 17.182v-3.913l-3.371 1.227v3.913z M13.756 17.154l3.3-1.2V12.04l-3.3 1.2zM13.678 21.217l-3.371 1.227v-3.912h-.078v3.912l-3.322-1.209v-3.913l-.053-.058-.025-.06-3.336-1.21v-3.948l.034.013 3.287 1.196.015-.078-3.261-1.187 3.26-1.187v-.109L3.876 9.62l-.307-.112 3.26-1.188v.877l.079-.055V6.769l3.257 1.185.058-.061L7.084 6.75l-.102-.037 3.24-1.179v-.083L6.854 6.677v.018l-.025.018v1.523L3.44 9.47v.02l-.025.017v4.007l-3.39 1.233v.019L0 14.784v3.995l.025.037 3.4 1.237.008-.006.007.01 3.4 1.238.008-.006.006.01 3.4 1.237.014-.009.012.01 3.45-1.256.026-.037-.078-.027zM3.493 9.563l3.257 1.185-3.257 1.187V9.562zM3.4 19.96L.078 18.752v-3.913l2.361.86.96.349v3.913zm.015-3.99L.335 14.85l-.182-.066 3.262-1.187v2.374zm3.399 5.231l-3.321-1.209v-3.912l3.321 1.209v3.912zM23.791 5.434l-3.21-1.17v2.338zM20.387 2.643l-3.24-1.18-3.27 1.19 3.247 1.182z"]};
+const Ico=({k})=><svg className="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill={ICONS[k][0]} d={ICONS[k][1]}/></svg>;
+const iconFor=h=>['github','linkedin','orcid','leetcode','credly','youtube','pypi'].find(k=>h.includes(k==='youtube'?'youtu':k+'.'));
+const socials=[['GitHub',L.gh],['LinkedIn',L.li],['LeetCode',L.lc],['YouTube',L.yt],['ORCID',L.orcid],['Credly',L.credly]];
+function Socials({style}){return <div className="row" style={style}>{socials.map(([n,h])=><a key={n} className="pill ic" href={h} target="_blank" rel="noopener noreferrer"><Ico k={n.toLowerCase()}/>{n}</a>)}</div>}
+const A=({href,children,...r})=>{const k=iconFor(href);return <a className={k?'ilink':undefined} href={href} target="_blank" rel="noopener noreferrer" {...r}>{k&&<Ico k={k}/>}{children}</a>};
+const Verify=({href,label='Verify'})=><A href={href}>{label}</A>;
+
+const research=[
+ {tag:'Published',t:'Algorithm Design and Mathematical Modeling for Efficient ASR in Low-Resource African Languages',p:'Published on Sciforum (2026) and presented as a contributed talk at Deep Learning IndabaX South Africa 2026, UKZN Durban.',l:[['Read the paper',L.paper],['Watch the talk',L.talk]]},
+ {tag:'Published · 2026',t:'Expanded Sample Space Theory: A Comprehensive Framework for Real-World Probability',p:'Published in the International Conference on AI Across Disciplines Proceedings Book (Selçuk University Press, 2026), p. 273. ISBN 978-975-448-284-3. Accepted for oral presentation at ICAAD 2026 (submission 648).',l:[['Read in proceedings',L.esst],['DOI (proceedings book)',L.esstDoi],['Verify acceptance',L.icaad]],cite:true},
+ {tag:'Poster',t:'Expanded Sample Space Theory (ESST) at SASA 2026',p:'Abstract A100 accepted as a poster presentation by the SASA 2026 Scientific Program Committee, Boksburg.',l:[['Conference site',L.sasa]]}
+];
+const certs=[
+ {t:'AMD ROCm Certified Associate',by:'AMD',when:'Issued 25 Dec 2026 · Expires 25 Dec 2028',p:'Certification in developing, optimising and deploying AI and HPC applications on AMD Instinct GPUs using ROCm and HIP.',skills:['ROCm','HIP','AI and HPC','Application development'],u:L.certAmd},
+ {t:'Deep Learning Fundamentals Lab',by:'WorldQuant University',when:'Issued 30 Dec 2026',p:'Six PyTorch deep learning projects, from tensors, gradient descent and manual backpropagation to building and tuning multi-layer perceptrons and convolutional neural networks.',skills:['PyTorch','Deep learning','Neural networks','Model optimisation','Data classification'],u:L.certWqu},
+ {t:'PyTorch Foundation Ambassador',by:'The Linux Foundation',when:'Issued 12 Oct 2026 · 2026 to 2028 cohort',p:'Awarded to those selected for the 2026 to 2028 ambassador cohort, who help grow Foundation projects through education, advocacy, events, mentorship and open source contributions.',skills:['PyTorch','Community leadership','Technical training','Public speaking','Mentorship'],u:L.certPt},
+ {t:'KCNA: Kubernetes and Cloud Native Associate',by:'The Linux Foundation',when:'Issued 25 May 2025 · Expires 26 May 2027',p:'Certification in Kubernetes and cloud-native fundamentals: kubectl, cluster architecture, the cloud-native landscape and security principles. Earned by passing a 90-minute proctored exam.',skills:['Kubernetes','Cloud native','GitOps','Service mesh','Containers'],u:L.certKcna}
+];
+const press=[
+ {src:'PyTorch Foundation · Blog, 17 Dec 2026',t:'PyTorch Foundation Ambassador Community Highlights, December 2026',p:'The Foundation\'s December recap of 60 contributions from 16 ambassadors worldwide, covering events, publications, software and community organizing. It features my Deep Learning IndabaX Lesotho talk on estimating an LLM\'s memory needs and training time, with a practice notebook that runs on a laptop CPU.',u:L.ptDec,cta:'Read the highlights'},
+ {src:'AF.NET · AIFOD, Dec 2026',t:'OpenAI and Andela Train 85 South African Engineers in Cape Town',p:'AI for Developing Countries Forum coverage of the Andela x OpenAI Codex Accelerator, with an analysis column that features my bilingual isiZulu project, Inzulolwazi, and its citation-gated retrieval.',u:'https://af.net/realtime/openai-and-andela-train-85-south-african-engineers-in-cape-town/',cta:'Read the article'},
+ {src:'UNISA CSET News · 14 Dec 2026',t:'UNISA Team Secures Second Place at the 2026 DIRISA Student Datathon Challenge',p:'The UNISA College of Science, Engineering and Technology newsletter congratulates the team and its mentor on 2nd place at the 8th DIRISA Student Datathon Challenge, hosted by the CSIR at Stellenbosch University.',u:'press/CSET-News-14-Dec-2026.pdf',cta:'Read the newsletter'},
+ {src:'TRUFM · Radio',t:'Science and Technology: discussing mathematics as a discipline',p:'A TRUFM radio discussion on mathematics as a discipline, shared on the station\'s Facebook page.',u:'https://web.facebook.com/trufm/posts/scienceandtechnology-we-are-discussing-mathematics-as-a-discipline-with-simanga-/1424538889719284/?_rdc=1&_rdr#',cta:'View the post'},
+ {src:'IBM Community · Blog, Apr 2025',t:'Harnessing the Power of IBM LinuxONE',p:'An article I wrote for the IBM Community, published on 24 April 2025.',u:'https://community.ibm.com/community/user/blogs/simanga-mchunu/2025/04/24/harnessing-the-power-of-ibm-linuxone',cta:'Read the article'},
+ {src:'Geekulcha · Young Geeks',t:'Young Geeks profile: Simanga Mchunu',p:'My profile page in the Geekulcha Young Geeks programme.',u:'https://www.geekulcha.dev/young-geeks/simanga-mchunu?fers=Hil1SUnjgxB2h3ZMjZfO',cta:'View the profile'},
+ {src:'TUT Newsroom · 2026',t:'Hacker Society prepares students for future-ready tech careers',p:'News coverage from Tshwane University of Technology on the Hacker Society and its work preparing students for tech careers.',u:'https://www.tut.ac.za/newsroom/all-news/2026/hacker-society-prepares-students-for-future-ready-tech-careers.php',cta:'Read the story'},
+ {src:'PyTorch Foundation · Blog, 2026',t:'Meet the 2026 PyTorch Foundation Ambassadors',p:'The PyTorch Foundation\'s announcement of its 2026 cohort of 24 ambassadors from communities across Africa, Asia, Europe and the United States. I am one of them.',u:'https://pytorch.org/blog/meet-the-2026-pytorch-foundation-ambassadors/',cta:'Read the announcement',img:'https://pytorch.org/wp-content/uploads/2026/10/PTFA-Announcement-1200x628-1.png',alt:'PyTorch Foundation "Welcome 2026 Ambassadors" banner showing the 24 ambassadors'},
+ {src:'LinkedIn',t:'Featured on LinkedIn',p:'More coverage of my work, shared on LinkedIn.',u:'https://lnkd.in/p/dgAb4CD9',cta:'Read more'}
+];
+const jobs=[
+ ['10 Dec 2026','Mentor, UNISA team "The Overfitters": 2nd Place, Technical Challenge','DIRISA Student Datathon Challenge 2026 · NICIS / CSIR · Sasria','Mentored a UNISA student team to 2nd place (R20 000) in the Technical Challenge of the 2026 DIRISA Student Datathon Challenge. I built the notebook and the web app, CampusAccompany AI, which turns campus protest-event and social media signals into a traffic-light campus status, a map and a three-step response plan for university leaders. The demo runs on synthetic data that follows the SASM codebook, so it shows that the method works rather than what is true for South Africa.',[['Live app',L.campus]]],
+ ['20 Nov 2026','Top 5 Winner, Andela x OpenAI Hackathon','Andela · OpenAI · Cape Town','Placed in the top 5 of the 2026 Andela x OpenAI hackathon in Cape Town, after two weeks of training and three days of building. My project, Inzulolwazi, is a web app and browser extension that re-examines African history and shows how it can be narrated from an African perspective rather than a colonial one. Received a US$500 prize.',[['Source code',L.inz],['Live demo',L.inzLive]]],
+ ['17 – 20 Nov 2026','Organiser, SA Community Challenge: Predictive Insights Youth Income Prediction','Zindi Ambassador hackathon · HackerRank · UNISA','Organised and set up a four-day Zindi hackathon for students in South Africa, where participants built models to predict whether a young person is employed from labour market survey data. 22 participants joined and 16 were active. Prizes from HackerRank included a one-year Infinity Plan and mock interview credits.',[['Challenge page','https://zindi.world/competitions/predictive-insights-youth-income-prediction-challenge-sa-ambassador-hack']]],
+ ['Oct 2026','Mentor and Technical Mentor, IBM Z Datathon 2026','Shooting Stars Foundation / IBM','Mentored and gave technical support to more than 17,000 participants from different countries in the 24-hour international datathon, for the second year in a row. Participants kept asking the same setup questions, so I built an agentic guide that helped students set up their LinuxONE Cloud environment, get mentor check-ins, troubleshoot technical issues and track deadlines with countdowns. Support queries dropped significantly compared with last year, which freed mentors to spend more time on participants\' projects.',[['Event page','https://www.starhacks.org/ibm-z-datathon-2026'],['Setup guide','https://ibmz-datathon-guide.vercel.app/']]],
+ ['2026 – Present','PyTorch Foundation Ambassador','Community leadership','Promote PyTorch through technical education, workshops and mentorship. Gave a talk on the computational cost of LLMs at Deep Learning IndabaX Lesotho, November 2026, featured in the PyTorch Foundation\'s December 2026 ambassador highlights.',[['Verify selection',L.pt],['December 2026 highlights',L.ptDec],['Credly badge',L.certPt]]],
+ ['2026 – Present','Machine Learning Researcher','Independent / UNISA Mathematical Sciences','Research in probability theory, ML and mathematical modeling, focused on speech recognition for African languages.',[['ORCID',L.orcid]]],
+ ['Oct 2025','Mentor, IBM Z Datathon','Shooting Star Foundation / IBM','Guided over 14,000 students from 44 countries applying AI to Technology for Good challenges.'],
+ ['2025 – 2026','Trainer','DIRISA / CSIR','Taught statistics, algorithms and unsupervised ML; ran the datathon and data science lifecycle for the 2025 and 2026 student cohorts.'],
+ ['Jul 2024 – Jan 2025','Intern: Backend Engineer Team Leader','Freshly Farm','Architecture, solution design, QA, database management and technical leadership.'],
+ ['Jul 2015 – Jun 2018','Junior Web Developer','Radio1584','Built and maintained front-end and backend features with the web team.'],
+ ['Dec 2021 – May 2022','Field Officer Organizer','Statistics South Africa','Community mobilisation, census geography and data collection.']
+];
+const projects=[
+ ['CampusAccompany AI','Python, data analysis, web app, Netlify','Built for the 2026 DIRISA Student Datathon Challenge with the UNISA team The Overfitters, which placed 2nd in the Technical Challenge. A campus-unrest early-warning dashboard with a timeline, a traffic-light status per university, a regional map and a 48-hour action plan for university leaders. The demo runs on synthetic data that follows the SASM codebook; the notebook loads real SASM and campus-event files when they are supplied.',null,null,['Live app',L.campus],'DIRISA 2026 · 2nd place'],
+ ['Inzulolwazi','Web app, browser extension, API','Built at the 2026 Andela x OpenAI hackathon in Cape Town, where it placed in the top 5. A web app and browser extension that re-examines African history and looks at how it can be narrated by Africans, not through a colonial narrative.','https://github.com/Simacoder/inzulolwazi','GitHub',['Live demo','https://inzulolwazi-api.onrender.com/#/'],'Andela x OpenAI · Top 5'],
+ ['Are Chess Ratings Calibrated?','Probability for AI, Python, Lichess data, React, Vite','Final capstone for the Stanford Online course Probability for Artificial Intelligence. Asks whether chess ratings, used as win probabilities, are calibrated, using the open Lichess database. Includes data splitting, calibration fitting, bootstrap confidence intervals and a small interactive website.','https://github.com/Simacoder/pai','GitHub',['Live site','https://pai-sigma-teal.vercel.app/'],'Stanford Online capstone'],
+ ['PolyDepend','Python, CLI and GUI, PyPI','Cross-language dependency resolver and manager. Analyses Python, JavaScript, Java, Ruby, Go and Rust projects, detects and resolves version conflicts, supports offline mode and dependency graphs, and is extensible through plugins. Install with pip install polydepend.','https://github.com/Simacoder/polydepend','GitHub',['PyPI package','https://pypi.org/project/polydepend/'],'Published on PyPI'],
+ ['K8s Observability Lab (KCNA)','Kubernetes, Prometheus, kind','Hands-on KCNA Chapter 7 lab on cloud-native observability, built for the Andela KCNA cohort I train. Learners stand up a local kind or minikube cluster and work through probes, metrics-server, kube-state-metrics, Prometheus and PromQL, and metrics-driven autoscaling with an HPA.','https://github.com/Simacoder/k8s-observability-lab','GitHub',null,'Andela KCNA cohort'],
+ ['Decision Tree from Scratch','Machine learning, Algorithms','A decision tree algorithm developed from scratch, built as Week 11 of my 52 Weeks Challenges series.','https://github.com/Simacoder/52_Weeks_Challenges/tree/main/week_11','GitHub'],
+ ['52 Weeks Challenges: Week 5','Weekly coding challenge','Week 5 of my 52 Weeks Challenges series, a year-long habit of building one project every week.','https://github.com/Simacoder/52_Weeks_Challenges/tree/main/Week_5','GitHub'],
+ ['E-commerce Backend System','Django, DRF, PostgreSQL, Swagger','ALX Project Nexus: a production-style e-commerce API.','https://simanga5.pythonanywhere.com/swagger/','Live API'],
+ ['FundFoward','AI, Fintech','Micro-bursary platform matching students with donors by need, academics and donor intent, with instant disbursement.','https://github.com/Simacoder/FundFoward','GitHub'],
+ ['SpazaShop E-commerce','Python, Django, JavaScript','Digital storefront for South African spaza shops.','https://github.com/Simacoder/spaza_online','GitHub'],
+ ['BUA App','ML, FastAPI, Google Cloud','Speech-to-text, translation and text-to-speech to bridge language gaps in healthcare.','https://github.com/Khanyisatechmed/bua-mvp-release','GitHub']
+];
+const skills=[
+ ['Machine learning','PyTorch, TensorFlow, Scikit-learn, Hugging Face, Deep Learning, NLP, Computer Vision, LLMs, Reinforcement Learning, Speech Recognition, MLOps, AMD ROCm, HIP'],
+ ['Languages','Python, C, C++, JavaScript, TypeScript, R, Dart, Assembly'],
+ ['Backend and cloud','Django, Flask, FastAPI, Node.js, REST APIs, Docker, Kubernetes, Nginx'],
+ ['Data and tools','SQL, PostgreSQL, MongoDB, Tableau, Power BI, Git, Linux, React, Angular']
+];
+const awards=[
+ ['KCNA: Kubernetes and Cloud Native Associate, The Linux Foundation',L.certKcna],
+ ['AMD ROCm Certified Associate, December 2026',L.certAmd],['WorldQuant University Deep Learning Fundamentals Lab, December 2026',L.certWqu],
+ ['2nd place, Technical Challenge, DIRISA Student Datathon Challenge 2026 (mentor, UNISA team The Overfitters, R20 000)',L.campus],
+ ['Top 5 winner, Andela x OpenAI Hackathon 2026, Cape Town (Inzulolwazi)',L.inzLive],['Multiple-time hackathon and datathon winner'],['Mentor, IBM Z Datathon 2026 (second consecutive year)','https://www.starhacks.org/ibm-z-datathon-2026'],
+ ['2026 PyTorch Foundation Ambassador',L.pt],['Featured in PyTorch Foundation Ambassador Community Highlights, December 2026',L.ptDec],['Published: Expanded Sample Space Theory, ICAAD 2026 Proceedings Book',L.esstDoi],['Oral presentation accepted: ICAAD 2026',L.icaad],['SASA 2026 poster accepted (A100)',L.sasa],['AOA Rising Stars 2026 Excellence Certificate',L.aoa],['Top Olympiad Mathematics student, AOA class of 2026'],
+ ['Won IBM Z Datathon 2024 (global number 1)'],['Won ALX Hackathon 2024'],['2nd place, Zindi / IndabaX South Africa 2025 hackathon with InstaDeep'],['Top 15 Young Geek Award, class of 2026'],['Speaker: Deep Learning IndabaX South Africa 2026 and Lesotho 2026'],['Zindi Ambassador 2025/26, 2x Tableau Ambassador'],['DIRISA Datathon judge and technical mentor 2025'],['Trainer, DIRISA / CSIR, 2025 and 2026']
+];
+const stats=[['17,000+','participants mentored at IBM Z Datathon 2026'],['Top 5','Andela x OpenAI Hackathon 2026, Cape Town'],['2nd','DIRISA Student Datathon Challenge 2026, mentored UNISA team'],['#1','global winner, IBM Z Datathon 2024'],['4','conference talks and acceptances in 2026'],['Multiple','hackathon and datathon wins']];
+const teach=[
+ {tag:'17 to 18 Nov 2026 · Lesotho',t:'Understanding the Computational Cost of LLMs with PyTorch',p:'Talk at Deep Learning IndabaX Lesotho as a PyTorch Ambassador. How to estimate parameters, FLOPs, training memory, the KV cache and memory-bound decoding on paper, then check each estimate in PyTorch. Includes a practice notebook that runs on a laptop CPU. Featured in the PyTorch Foundation\'s December 2026 ambassador highlights.',l:[['Slides','talks/LLM_Computational_Cost_IndabaX_Lesotho.pptx'],['Practice notebook','talks/LLM_cost_practice.ipynb'],['Featured by PyTorch',L.ptDec]]},
+ {tag:'2025 and 2026 · DIRISA / CSIR',t:'Trainer and mentor: DIRISA Student Datathon Challenge',p:'Trained and mentored student teams on statistics, algorithms, unsupervised ML and the data science lifecycle. In 2026 the UNISA team I mentored, The Overfitters, took 2nd place in the Technical Challenge with CampusAccompany AI.',l:[['CampusAccompany AI',L.campus]]},
+ {tag:'29 May 2026 · Online',t:'Building a Large Language Model from Scratch',p:'An introductory practical session on building and understanding LLMs using Python and AI fundamentals. Hosted by Dorothy Akoth for Divas in AI, with Zindi.',l:[['Slides',L.slides],['Colab notebook',L.colab]]},
+ {tag:'Andela cohort',t:'KCNA trainer: Kubernetes and Cloud Native Associate',p:'Training an Andela cohort for the KCNA exam, including a hands-on observability lab on a real local cluster.',l:[['Lab on GitHub',L.k8s]]},
+ {tag:'14 Feb 2026',t:'Zindi Study Jam: Financial Health Prediction Challenge',p:'A hands-on, beginner-friendly, step-by-step walkthrough of a first Zindi challenge.',l:[]}
+];
+const nav=[['research','Research'],['experience','Experience'],['projects','Projects'],['teaching','Teaching'],['skills','Skills'],['certificates','Certificates'],['awards','Awards'],['gallery','Gallery'],['community','Community'],['opportunities','Jobs'],['refer','Refer me'],['contact','Contact']];
+
+function MailBtn({cls='btn',children='Send a Mail'}){return <a className={cls} href={MAIL} target="_blank" rel="noopener noreferrer">✉ {children}</a>}
+function CV(){return <a className="btn soft" href="Simanga_Mchunu_CV.pdf" download="Simanga_Mchunu_CV.pdf">⬇ Download CV</a>}
+function Copy(){const[ok,set]=useState(false);
+ const go=async()=>{try{await navigator.clipboard.writeText(EMAIL);set(true);setTimeout(()=>set(false),1800)}catch(e){window.prompt('Copy email:',EMAIL)}};
+ return <button className="btn soft" onClick={go}>{ok?'Copied':'Copy email'}</button>}
+function Sec({id,title,children}){return <section id={id}><div className="wrap"><h2>{title}</h2>{children}</div></section>}
+
+const CITES={APA:"Mchunu, S. C. (2026). Expanded sample space theory: A comprehensive framework for real-world probability. In H. Kahramanlı Örnek (Ed.), International Conference on AI Across Disciplines Proceedings Book (p. 273). Selçuk University Press. https://doi.org/10.59726/SUPress/9789754482843",IEEE:"S. C. Mchunu, \"Expanded Sample Space Theory: A Comprehensive Framework for Real-World Probability,\" in International Conference on AI Across Disciplines Proceedings Book, H. Kahramanlı Örnek, Ed. Konya, Türkiye: Selçuk University Press, 2026, p. 273, doi: 10.59726/SUPress/9789754482843.",BibTeX:"@inproceedings{mchunu2026esst,\n  author    = {Mchunu, Simanga Comfort},\n  title     = {{Expanded Sample Space Theory: A Comprehensive Framework for Real-World Probability}},\n  booktitle = {International Conference on AI Across Disciplines Proceedings Book},\n  editor    = {Kahramanl{\\i} {\\\"O}rnek, Humar},\n  publisher = {Sel{\\c{c}}uk University Press},\n  year      = {2026},\n  pages     = {273},\n  isbn      = {978-975-448-284-3},\n  doi       = {10.59726/SUPress/9789754482843}\n}"};
+function Cite(){
+ const[f,setF]=useState('APA');const[ok,setOk]=useState(false);
+ const cp=async()=>{try{await navigator.clipboard.writeText(CITES[f]);setOk(true);setTimeout(()=>setOk(false),1800)}catch(e){window.prompt('Copy:',CITES[f])}};
+ return <div style={{marginTop:20}}>
+  <div className="row" style={{marginTop:0,gap:10}}>{Object.keys(CITES).map(k=><button key={k} className={'pill'+(f===k?' on':'')} aria-pressed={f===k} onClick={()=>{setF(k);setOk(false)}}>{k}</button>)}</div>
+  <pre className="refmsg inset" style={{fontSize:13,marginTop:14}}>{CITES[f]}</pre>
+  <div className="row" style={{marginTop:12,gap:18,alignItems:'center'}}>
+   <button className="pill" onClick={cp}>{ok?'Copied':'Copy citation'}</button>
+   <a href="publications/mchunu2026esst.bib" download>.bib</a>
+   <a href="publications/mchunu2026esst.ris" download>.ris</a>
+   <a href="publications/esst.html">Citation page</a>
+  </div>
+ </div>}
+
+function Refer(){
+ const[ok,setOk]=useState('');
+ const base='https://www.simangamchunu.co.za/';
+ const cv='https://drive.google.com/file/d/1-EuHQ_gxeaPb-6H9VDSpOnHVHrNOpMSy/view?usp=sharing';
+ const subject='Referral: Simanga Mchunu';
+ const body='Hi,\n\nI think Simanga is a perfect fit for our post. His work ethic, technical ability and leadership fit well. May you please look at his resume and portfolio:\n\nPortfolio: '+base+'\nResume: '+cv+'\nLinkedIn: '+L.li+'\n\nThank you.';
+ const mailto='mailto:?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+ const gmail='https://mail.google.com/mail/?view=cm&fs=1&su='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+ const cp=async(txt,key)=>{try{await navigator.clipboard.writeText(txt);setOk(key);setTimeout(()=>setOk(''),1800)}catch(e){window.prompt('Copy:',txt)}};
+ return <div className="item raise" style={{padding:'32px 28px'}}>
+  <p style={{maxWidth:'62ch',marginTop:0}}>Know a team hiring or a post that fits? Forward them this ready-made message. It opens in your email app with my portfolio and resume links already filled in. Add the recipient and send.</p>
+  <pre className="refmsg inset" aria-label="Referral message preview">{body}</pre>
+  <div className="row">
+   <a className="btn" href={mailto}>✉ Refer me by email</a>
+   <a className="btn soft" href={gmail} target="_blank" rel="noopener noreferrer">Open in Gmail</a>
+   <button className="btn soft" onClick={()=>cp(body,'msg')}>{ok==='msg'?'Copied':'Copy message'}</button>
+   <button className="btn soft" onClick={()=>cp(base,'link')}>{ok==='link'?'Copied':'Copy portfolio link'}</button>
+  </div>
+ </div>}
+
+const cats=['All','Talks','Mentoring & judging','Competitions','Community'];
+const pics=[
+ ['dirisa-2026-cheque.jpeg','UNISA team with the R20 000 2nd Place Technical Challenge cheque, DIRISA Student Datathon Challenge 2026','Competitions',1280,960],
+ ['dirisa-2026-overfitters.jpeg','UNISA "The Overfitters" announced as 2nd place winners, DIRISA Student Datathon Challenge 2026','Competitions',1200,1600],
+ ['dirisa-2026-presenting.jpeg','The team presenting CampusAccompany AI to the judges, DIRISA Student Datathon Challenge 2026','Mentoring & judging',1280,960],
+ ['andela-openai-cheque-peace.jpeg','Top 5 winner at the 2026 Andela x OpenAI hackathon, Cape Town, 20 Nov 2026','Competitions',1600,1200],
+ ['andela-openai-winners-stage.jpeg','On stage with the other winners at the Andela x OpenAI hackathon, Cape Town','Competitions',2212,1659],
+ ['andela-openai-cheque-handover.jpeg','Receiving the Andela x OpenAI prize cheque on stage','Competitions',2212,1659],
+ ['andela-openai-cheque-portrait.jpeg','Andela x OpenAI hackathon prize, Cape Town, 20 Nov 2026','Competitions',1200,1600],
+ ['andela-openai-cheque-letters.jpeg','With the prize cheque after the Andela x OpenAI hackathon','Competitions',1280,960],
+ ['andela-openai-sign.jpeg','The OpenAI lit letters at the Andela x OpenAI hackathon venue, Cape Town','Community',1600,1200],
+ ['llm-session','Speaker at "Building a Large Language Model from Scratch", Divas in AI with Zindi, 29 May 2026','Talks',800,800],
+ ['indabax-2026-talk','Presenting my ASR research at Deep Learning IndabaX South Africa 2026','Talks',461,1000],
+ ['indabax-2026-slide','Title slide of my contributed talk, 8 July 2026','Talks',1000,1000],
+ ['indabax-2026-poster','Poster session at Deep Learning IndabaX South Africa 2026','Talks',562,1000],
+ ['zindi-study-jam','Zindi Study Jam I hosted: Financial Health Prediction Challenge, 14 Feb 2026','Talks',1000,1000],
+ ['mentoring-google-zindi','Mentoring participants at the Google Zindi hackathon 2026, Johannesburg','Mentoring & judging',1000,693],
+ ['mentoring-pupils','Mentoring a school pupil team in the challenge, Cape Town','Mentoring & judging',1000,707],
+ ['judging-prep','Preparing to judge the technical side of participants\' projects, Dec 2025','Mentoring & judging',1000,707],
+ ['judge-dirisa','Technical judge, DIRISA Datathon','Mentoring & judging',1000,707],
+ ['venda-winners','University of Limpopo students, I mentored won the DIRISA challenge, Dec 2025','Mentoring & judging',1000,707],
+ ['second-place','2nd place, Zindi hackathon with InstaDeep, Cape Town, July 2025','Competitions',1000,667],
+ ['top15','Top 15 Young Geeks, Class of 2026 (Geekulcha)','Competitions',1000,562],
+ ['indabax-2025','Deep Learning IndabaX South Africa 2025, Cape Town','Community',750,1000],
+ ['indabax-2026-crew','With fellow attendees at Deep Learning IndabaX South Africa 2026','Community',750,1000],
+ ['google-cloud-summit','Google Cloud Summit, July 2026','Community',1000,1000],
+ ['preppilot-team','PrepPilot team at the UNISA agentic hackathon, September 2026','Competitions',1000,750],
+ ['preppilot-trio','PrepPilot teammates at the UNISA agentic hackathon, September 2026','Competitions',750,1000]
+];
+const imgSrc=n=>'gallery/'+(/\.\w+$/.test(n)?n:n+'.jpg');
+function Gallery(){const[c,setC]=useState('All');const[o,setO]=useState(null);
+ useEffect(()=>{const k=e=>e.key==='Escape'&&setO(null);window.addEventListener('keydown',k);return()=>window.removeEventListener('keydown',k)},[]);
+ const list=pics.filter(p=>c==='All'||p[2]===c);
+ return <>
+  <div className="row" style={{marginTop:0,marginBottom:26}}>{cats.map(x=><button key={x} className={'pill'+(c===x?' on':'')} aria-pressed={c===x} onClick={()=>setC(x)}>{x}</button>)}</div>
+  <div className="gal">{list.map(p=><figure className="g raise" key={p[0]}><button className="gb" onClick={()=>setO(p)} aria-label={'Enlarge photo: '+p[1]}><img src={imgSrc(p[0])} alt={p[1]} width={p[3]} height={p[4]} loading="lazy"/></button><figcaption>{p[1]}</figcaption></figure>)}</div>
+  {o&&<div className="lb" role="dialog" aria-modal="true" onClick={()=>setO(null)}><img src={imgSrc(o[0])} alt={o[1]}/><p>{o[1]}</p><button className="btn" onClick={()=>setO(null)}>Close</button></div>}
+ </>}
+const FORM_MAIL='datawithsima@gmail.com';
+const FORM_ENDPOINT='https://formsubmit.co/ajax/'+FORM_MAIL;
+const kinds=['Solve a project for me','Mentorship','Tutoring','Build a project','Research collaboration'];
+function RequestForm(){
+ const[st,setSt]=useState('idle');
+ const send=async e=>{e.preventDefault();const f=e.currentTarget;const d=Object.fromEntries(new FormData(f));
+  if(d._honey)return;setSt('sending');
+  try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...d,_subject:'Portfolio request: '+d.type,_template:'table',_captcha:'false'})});
+   const j=await r.json().catch(()=>({}));
+   if(r.ok&&String(j.success)!=='false'){setSt('ok');f.reset()}else setSt('err')}catch(x){setSt('err')}};
+ return <form onSubmit={send}>
+  <input type="text" name="_honey" tabIndex="-1" autoComplete="off" style={{display:'none'}} aria-hidden="true"/>
+  <div className="fgrid">
+   <div className="field"><label htmlFor="rn">Your name</label><input className="in" id="rn" name="name" required autoComplete="name"/></div>
+   <div className="field"><label htmlFor="re">Your email</label><input className="in" id="re" name="email" type="email" required autoComplete="email"/></div>
+   <div className="field"><label htmlFor="rt">What do you need?</label><select className="in" id="rt" name="type" required>{kinds.map(k=><option key={k}>{k}</option>)}</select></div>
+   <div className="field"><label htmlFor="rl">Timeline (optional)</label><input className="in" id="rl" name="timeline" placeholder="For example: 2 weeks"/></div>
+  </div>
+  <div className="field"><label htmlFor="rd">Project details</label><textarea className="in" id="rd" name="details" required placeholder="Describe the problem, your goal, and any tools or data involved."/></div>
+  <button className="btn" type="submit" disabled={st==='sending'}>{st==='sending'?'Sending...':'Send request'}</button>
+  <div aria-live="polite">
+   {st==='ok'&&<div className="msg inset">Thank you, your request was sent. I will reply to the email you gave.</div>}
+   {st==='err'&&<div className="msg inset">Sorry, that did not send. Please email <a href={'mailto:'+FORM_MAIL+'?subject='+encodeURIComponent('Project request')}>{FORM_MAIL}</a> directly.</div>}
+  </div>
+ </form>}
+const IC={yt:['#FF0000','YouTube',"M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"],lc:['#FFA116','LeetCode',"M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"]};
+function Logo({k}){
+ if(k==='zindi')return <div className="logo"><img src="zindi-logo.png" alt="Zindi"/></div>;
+ const[c,n,d]=IC[k];return <div className="logo"><svg viewBox="0 0 24 24" width="32" height="32" role="img" aria-label={n}><path fill={c} d={d}/></svg></div>}
+
+const ARB='https://www.arbeitnow.com/api/job-board-api';
+const REL=/data scien|data engineer|data analy|machine learning|\bml\b|\bai\b|mlops|nlp|python|software|backend|back-end|full.?stack|developer|devops|\bsre\b|cloud|kubernetes|platform engineer/i;
+const catOf=j=>{const s=j.title+' '+(j.tags||[]).join(' ');return /data|machine learning|\bml\b|\bai\b|mlops|nlp|analytic/i.test(s)?'Data & ML':/devops|\bsre\b|cloud|kubernetes|platform|infrastructure/i.test(s)?'DevOps':'Software'};
+const plain=h=>{const t=document.createElement('div');t.innerHTML=h||'';return(t.textContent||'').replace(/\s+/g,' ').trim()};
+const short=s=>s.length>190?s.slice(0,187).trimEnd()+'...':s;
+const normJob=j=>({id:j.slug,title:j.title,company:j.company_name,loc:j.location,remote:!!j.remote,type:(j.job_types||[])[0]||'',tags:j.tags||[],posted:j.created_at,url:j.url,sum:short(plain(j.description))});
+async function loadJobs(){
+ try{const r=await fetch('/api/jobs');if(!r.ok)throw new Error('no proxy');const j=await r.json();if(Array.isArray(j.jobs))return j.jobs}catch(e){}
+ const pages=await Promise.all([1,2,3].map(p=>fetch(ARB+'?page='+p).then(r=>r.json()).catch(()=>({data:[]}))));
+ const seen=new Set();
+ return pages.flatMap(p=>p.data||[]).map(normJob).filter(x=>x.id&&!seen.has(x.id)&&seen.add(x.id)&&REL.test(x.title+' '+x.tags.join(' '))).sort((a,b)=>b.posted-a.posted).slice(0,18);
+}
+const ago=ts=>{const t=typeof ts==='number'?(ts>1e12?ts/1000:ts):Date.parse(ts)/1000;const d=Math.max(0,Math.floor((Date.now()/1000-t)/86400));return d===0?'today':d===1?'1 day ago':d+' days ago'};
+const events=[
+ {t:"E-GOV'A Hackathon 2026",when:'Teams of 3 to 5 students',place:'Africa',dl:'2026-10-12',dlText:'Register by 12 Oct 2026',end:'2026-10-12',p:'Hackathon for university students in ICT, AI and computer science on AI and e-governance for public services. Each team needs a lecturer or mentor.',url:'https://www.digitalbusiness.africa/en/e-gova-hackathon-2026-registration-deadline-extended-to-october-12/',cta:'Register'},
+ {t:'PayPal AI Hackathon',when:'Online',place:'Global',dl:'2026-11-12',dlText:'Submit by 12 Nov 2026',end:'2026-11-12',p:'Build with PayPal and AI. Listed on Devpost with an online submission deadline.',url:'https://devpost.com/c/artificial-intelligence',cta:'View on Devpost'},
+ {t:'Tech Hub Africa Hackathon 2026',when:'Virtual',place:'Africa',dl:'2026-12-18',dlText:'Submit by 18 Dec 2026',end:'2026-12-18',p:'Youth-led innovation programme on smart cities, public health, renewable energy and IoT, using AI and machine learning.',url:'https://dorahacks.io/hackathon/hackathon2026challenge',cta:'Apply'},
+ {t:'IEEE ICTAS 2026',when:'14 to 16 Oct 2026',place:'Durban, South Africa',dl:null,dlText:'Check the conference page for registration',end:'2026-10-16',p:'IEEE Conference on Information Communications Technology and Society.',url:'https://mldsafrica.co.za/',cta:'View details'},
+ {t:'SACAIR 2026',when:'30 Nov to 4 Dec 2026',place:'KwaZulu-Natal, South Africa',dl:null,dlText:'Check the conference page for registration',end:'2026-12-04',p:'Southern African Conference for Artificial Intelligence Research.',url:'https://mldsafrica.co.za/',cta:'View details'}
+];
+const daysLeft=d=>Math.ceil((new Date(d+'T23:59:59')-Date.now())/864e5);
+function Opportunities(){
+ const[tab,setTab]=useState('Jobs');const[cat,setCat]=useState('All');const[jobs,setJobs]=useState(null);const[err,setErr]=useState(false);
+ useEffect(()=>{let on=true;loadJobs().then(j=>on&&setJobs(j)).catch(()=>on&&setErr(true));return()=>{on=false}},[]);
+ const list=(jobs||[]).filter(j=>cat==='All'||catOf(j)===cat);
+ const evs=events.filter(e=>new Date(e.end+'T23:59:59')>=Date.now());
+ return <>
+  <div className="row" style={{marginTop:0,marginBottom:14}}>{['Jobs','Events'].map(x=><button key={x} className={'pill'+(tab===x?' on':'')} aria-pressed={tab===x} onClick={()=>setTab(x)}>{x}</button>)}</div>
+  {tab==='Jobs'&&<>
+   <div className="row" style={{marginTop:0,marginBottom:26}}>{['All','Data & ML','Software','DevOps'].map(x=><button key={x} className={'pill'+(cat===x?' on':'')} aria-pressed={cat===x} onClick={()=>setCat(x)}>{x}</button>)}</div>
+   {!jobs&&!err&&<p className="note">Loading live jobs...</p>}
+   {err&&<p className="note">Live jobs are unavailable right now. Browse the board directly at <A href="https://www.arbeitnow.com/">arbeitnow.com</A>.</p>}
+   {jobs&&list.length===0&&<p className="note">No matching roles right now. Check back soon.</p>}
+   <div className="grid">{list.map(j=><article className="item raise" key={j.id}>
+    <div className="row" style={{marginTop:0,gap:8,marginBottom:12}}><span className="tag inset" style={{margin:0}}>{j.remote?'Remote':'On-site'}</span>{j.type&&<span className="tag inset" style={{margin:0}}>{j.type}</span>}<span className="tag inset" style={{margin:0}}>{catOf(j)}</span></div>
+    <h3>{j.title}</h3><div style={{color:'var(--acc)',fontSize:14,fontWeight:700}}>{j.company}{j.loc?' · '+j.loc:''}</div>
+    <p className="clamp">{j.sum}</p>
+    <div className="meta">Open · Posted {ago(j.posted)}<br/>Apply by: not stated, apply early</div>
+    <a className="btn" href={j.url} target="_blank" rel="noopener noreferrer nofollow">Apply</a>
+   </article>)}</div>
+   <p className="note">Live listings from <A href="https://www.arbeitnow.com/">Arbeitnow</A>, mostly remote and European roles. Deadlines are not published by the feed, so confirm on the listing.</p>
+  </>}
+  {tab==='Events'&&<>
+   <div className="grid">{evs.map(e=><article className="item raise" key={e.t}>
+    <span className="tag inset">{e.dl?daysLeft(e.dl)+' days left':'Upcoming'}</span>
+    <h3>{e.t}</h3><div style={{color:'var(--acc)',fontSize:14,fontWeight:700}}>{e.when} · {e.place}</div>
+    <p>{e.p}</p><div className="meta">{e.dlText}</div>
+    <a className="btn" href={e.url} target="_blank" rel="noopener noreferrer">{e.cta}</a>
+   </article>)}</div>
+   <p className="note">Hand-picked events, last checked 5 Oct 2026. Past events hide automatically; always confirm dates and deadlines on the organiser's page.</p>
+  </>}
+ </>}
+function App(){
+ const[cur,setCur]=useState('');const[open,setOpen]=useState(false);
+ useEffect(()=>{const k=e=>e.key==='Escape'&&setOpen(false);window.addEventListener('keydown',k);return()=>window.removeEventListener('keydown',k)},[]);
+ const goHome=e=>{e.preventDefault();setOpen(false);window.scrollTo({top:0,behavior:'smooth'});if(window.history&&history.replaceState)history.replaceState(null,'',location.pathname+location.search)};
+ useEffect(()=>{const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&setCur(e.target.id)),{rootMargin:'-40% 0px -55% 0px'});
+  nav.forEach(([id])=>{const el=document.getElementById(id);el&&o.observe(el)});return()=>o.disconnect()},[]);
+ return <>
+ <div id="top"></div>
+ <nav><div className="wrap">
+  <a className="brand" href="#top" aria-label="Simanga Mchunu, back to home" onClick={goHome}><img src="logo.png" alt="" width="57" height="38"/></a>
+  <button className="burger" aria-label={open?'Close menu':'Open menu'} aria-expanded={open} aria-controls="menu" onClick={()=>setOpen(!open)}><span/><span/><span/></button>
+  <div id="menu" className={'menu'+(open?' open':'')}>
+   <a href="#top" className="pill only-m" onClick={goHome}>Home</a>
+   {nav.map(([id,n])=><a key={id} href={'#'+id} className={'pill'+(cur===id?' on':'')} onClick={()=>setOpen(false)}>{n}</a>)}
+  </div>
+ </div></nav>
+ <header className="wrap hero">
+  <div>
+   <h1>Simanga Mchunu</h1>
+   <p style={{marginTop:14}}>Machine learning engineer and AI researcher. I build speech technology and probability models for African languages and real-world uncertainty, and ship them as backend systems.</p>
+   <p style={{marginTop:10}}>Backend engineer, MLOps and DevOps practitioner, applied mathematician and trainer. I design and ship machine learning systems, research speech technology for African languages, and teach cloud-native and ML skills to developers and students.</p>
+   <div className="row"><MailBtn/><CV/><a className="btn soft" href="#request">Submit a project</a><a className="btn soft" href="#refer">Refer me</a></div>
+   <Socials style={{marginTop:18}}/>
+   <div className="stats">{stats.map(x=><div className="stat raise" key={x[1]}><b>{x[0]}</b><span>{x[1]}</span></div>)}</div>
+  </div>
+  <div className="card raise" id="card">
+   <div className="inset" style={{padding:8,marginBottom:20}}><img className="photo" src="photo.jpg" alt="Simanga Mchunu speaking at a conference" width="640" height="640"/></div>
+   <div className="name">Simanga Mchunu</div>
+   <div className="role">ML Engineer · ML Researcher · Backend · MLOps · DevOps · Applied Mathematician · Trainer</div>
+   <ul>
+    <li className="inset"><b>Email</b><br/>{EMAIL}</li>
+    <li className="inset"><b>Based in</b><br/>Pretoria, South Africa</li>
+    <li className="inset"><b>Education</b><br/>Graduate, BSc Applied Mathematics and Computer Science, UNISA (2026)</li>
+   </ul>
+   <div className="row" style={{marginTop:0}}><MailBtn/><Copy/></div>
+  </div>
+ </header>
+
+ <Sec id="research" title="Research, talks and press"><div className="grid">
+  {research.map(r=><article className="item raise" key={r.t}><span className="tag inset">{r.tag}</span><h3>{r.t}</h3><p>{r.p}</p><div className="row" style={{marginTop:0,gap:18}}>{r.l.map(([n,h])=><Verify key={n} href={h} label={n}/>)}</div>{r.cite&&<Cite/>}</article>)}
+ </div>
+  <h3 id="press" style={{fontSize:22,margin:'40px 0 22px'}}>In the press: articles on my work</h3>
+  <div className="grid">
+  {press.map(a=><article className="item raise" key={a.u}>{a.img&&<img className="pimg" src={a.img} alt={a.alt||a.t} loading="lazy" onError={e=>{e.currentTarget.style.display='none'}}/>}<span className="tag inset">{a.src}</span><h3>{a.t}</h3><p>{a.p}</p><div className="row" style={{marginTop:0,gap:18}}><A href={a.u}>{a.cta}</A></div></article>)}
+ </div></Sec>
+
+ <Sec id="experience" title="Experience"><div className="tl">
+  {jobs.map(j=><article className="item raise" key={j[1]+j[0]}><div className="when">{j[0]}</div><div><h3>{j[1]}</h3><div style={{color:'var(--mute)',fontSize:14}}>{j[2]}</div><p>{j[3]}</p><div className="row" style={{marginTop:0,gap:18}}>{(j[4]||[]).map(([n,h])=><Verify key={n} href={h} label={n}/>)}</div></div></article>)}
+ </div></Sec>
+
+ <Sec id="projects" title="Projects"><div className="grid">
+  {projects.map(p=><article className="item raise" key={p[0]}>{p[6]&&<span className="tag inset">{p[6]}</span>}<h3>{p[0]}</h3><div style={{color:'var(--acc)',fontSize:14,fontWeight:700}}>{p[1]}</div><p>{p[2]}</p><div className="row" style={{marginTop:0,gap:18}}>{p[3]&&<A href={p[3]}>{p[4]}</A>}{p[5]&&<A href={p[5][1]}>{p[5][0]}</A>}</div></article>)}
+ </div></Sec>
+
+ <Sec id="teaching" title="Training and workshops"><div className="grid">
+  {teach.map(r=><article className="item raise" key={r.t}><span className="tag inset">{r.tag}</span><h3>{r.t}</h3><p>{r.p}</p>{r.l.length>0&&<div className="row" style={{marginTop:0,gap:18}}>{r.l.map(([n,h])=><Verify key={n} href={h} label={n}/>)}</div>}</article>)}
+ </div></Sec>
+
+ <Sec id="skills" title="Skills"><div className="grid">
+  {skills.map(s=><div className="item raise skill" key={s[0]}><h3>{s[0]}</h3><div className="chips">{s[1].split(', ').map(x=><span className="inset" key={x}>{x}</span>)}</div></div>)}
+ </div></Sec>
+
+ <Sec id="certificates" title="Certifications and badges"><div className="grid">
+  {certs.map(c=><article className="item raise cert" key={c.t}><span className="tag inset">{c.by}</span><h3>{c.t}</h3><div style={{color:'var(--acc)',fontSize:14,fontWeight:700}}>{c.when}</div><p>{c.p}</p><div className="chips" style={{marginBottom:18}}>{c.skills.map(x=><span className="inset" key={x}>{x}</span>)}</div><A href={c.u}>Verify on Credly</A></article>)}
+ </div></Sec>
+
+ <Sec id="awards" title="Honors and awards"><ul className="aw">
+  {awards.map(a=><li className="inset" key={a[0]}>{a[0]}{a[1]&&<> · <Verify href={a[1]}/></>}</li>)}
+ </ul></Sec>
+
+ <Sec id="gallery" title="Gallery: events I have been part of"><Gallery/></Sec>
+
+ <Sec id="community" title="Community and channels"><div className="grid">
+  <article className="item raise"><Logo k="yt"/><h3>YouTube: Simanga Mchunu</h3><p>Tutorials and talks on machine learning, data science and building with AI.</p><a className="btn" href={L.yt} target="_blank" rel="noopener noreferrer">Watch on YouTube</a></article>
+  <article className="item raise"><Logo k="zindi"/><h3>Zindi South Africa</h3><p>Zindi Ambassador 2025/26 and competitor on the South African all-time leaderboard.</p><a className="btn" href={L.zindi} target="_blank" rel="noopener noreferrer">View the leaderboard</a></article>
+  <article className="item raise"><Logo k="lc"/><h3>LeetCode progress</h3><p>Follow my data structures and algorithms practice and problem-solving progress.</p><a className="btn" href={L.lc} target="_blank" rel="noopener noreferrer">View my progress</a></article>
+  <article className="item raise"><h3>Code and profiles</h3><p>Open-source work, professional profile, research identifier and verified badges.</p><Socials style={{marginTop:0}}/></article>
+ </div></Sec>
+
+ <Sec id="opportunities" title="Jobs and events"><Opportunities/></Sec>
+
+ <Sec id="refer" title="Refer me to your work opportunity"><Refer/></Sec>
+
+ <Sec id="contact" title="Let's talk"><div className="item raise" style={{textAlign:'center',padding:'40px 22px'}}>
+  <h3 style={{fontSize:24}}>Hiring, collaborating or curious about the research?</h3>
+  <p style={{maxWidth:'46ch',margin:'10px auto 22px'}}>Send me a mail and I will reply. Here is my card.</p>
+  <div className="row" style={{justifyContent:'center'}}><MailBtn/><CV/><Copy/></div>
+ </div>
+  <div className="item raise" id="request" style={{marginTop:28,padding:'32px 28px'}}>
+   <h3 style={{fontSize:22}}>Submit a project or request</h3>
+   <p style={{maxWidth:'62ch'}}>Need a project solved, a mentor, a tutor, something built, or a research collaborator? Tell me what you need and I will get back to you.</p>
+   <RequestForm/>
+  </div></Sec>
+ <footer>© 2026 Simanga Mchunu · Pretoria, South Africa</footer>
+ <div className="fab"><MailBtn/></div>
+ </>}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>
